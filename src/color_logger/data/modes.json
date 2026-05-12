@@ -1,0 +1,10 @@
+{
+  "normal":      ["info", "success", "warning", "error", "critical", "fatal", "ui", "menu", "input", "event", "network"],
+  "debug":       ["info", "success", "warning", "error", "critical", "fatal", "ui", "menu", "input", "startup", "shutdown", "event", "database", "network", "debug", "tracking", "security", "performance", "audit", "lock"],
+  "verbose":     ["info", "debug", "success", "warning", "error", "critical", "fatal", "startup", "shutdown", "tracking", "performance", "analytics", "audit", "database", "network", "security", "lock", "ui", "menu", "input", "event"],
+  "quiet":       ["info", "input", "warning", "error", "critical", "fatal"],
+  "silent":      ["error", "critical", "fatal"],
+  "performance": ["performance", "analytics", "startup", "shutdown"],
+  "tracking":    ["tracking", "debug", "info"],
+  "secure":      ["security", "audit", "error", "critical", "fatal"]
+}
